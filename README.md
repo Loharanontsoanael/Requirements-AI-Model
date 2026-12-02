@@ -2,7 +2,7 @@
 
 Sorts software requirements into **functional** and **non-functional**, with a theme and a confidence score for each one, so a business expert only has to review the ambiguous cases.
 
-Team project from the first year of the Master's in Computer Science at École Nationale d'Informatique (Fianarantsoa, Madagascar).
+Master's project (first year of the Master's in Computer Science at École Nationale d'Informatique, Fianarantsoa, Madagascar). I built it end to end: dataset, fine-tuning, evaluation, extraction app and report.
 
 ## The problem
 
@@ -23,7 +23,7 @@ Requirements are scattered across specifications, documents and meeting recordin
 | Back end: file upload, audio transcription, requirement extraction | [Noumss26/ProjetM1-Back](https://github.com/Noumss26/ProjetM1-Back) | Python, FastAPI, Whisper |
 | Front end: the VocaNeed interface | [Noumss26/ProjetM1-Front](https://github.com/Noumss26/ProjetM1-Front) | React, TypeScript, Vite |
 
-The fine-tuning notebook and the LoRA adapters are not published yet.
+Both repositories were pushed from a relative's GitHub account at the time. The fine-tuning notebook and the LoRA adapters are not published yet.
 
 ## Limits and next steps
 
